@@ -1,4 +1,4 @@
-## Tweezers.Core
+## Tweezers.Core Types
 1. **Attributes**
    - [[DoNotDiscoverAttribute]]
 2. **Metadata**
