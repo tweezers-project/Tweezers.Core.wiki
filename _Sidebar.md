@@ -2,6 +2,7 @@
 1. **Attributes**
    - [[DoNotDiscoverAttribute]]
    - [[DiscoverableAttribute]]
+   - [[DisplayNameAttribute]]
 2. **Metadata**
    - [[DiscoverableMetadata]]
    - [[PropertyMetadata]]
