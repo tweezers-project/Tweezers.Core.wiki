@@ -1,8 +1,8 @@
 ## Tweezers.Core
 1. **Attributes**
-  - [[DoNotDiscoverAttribute]]
+   - [[DoNotDiscoverAttribute]]
 2. **Metadata**
-  - [[DiscoverableMetadata]]
-  - [[PropertyMetadata]]
+   - [[DiscoverableMetadata]]
+   - [[PropertyMetadata]]
 3. **Enums**
-  - [[PropertyTypes]]
+   - [[PropertyTypes]]
