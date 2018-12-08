@@ -11,4 +11,7 @@
 3. **Enums**
    - [[PropertyTypes]]
 
-## Getting Started
+# Discovery API
+1. **Controllers**
+   - [[TweezersController]]
+# Getting Started
