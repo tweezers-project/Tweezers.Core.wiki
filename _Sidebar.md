@@ -1,4 +1,6 @@
 ## Tweezers.Core Types
+
+# Discoveries
 1. **Attributes**
    - [[DoNotDiscoverAttribute]]
    - [[DiscoverableAttribute]]
