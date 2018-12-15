@@ -1,7 +1,7 @@
 ## Tweezers.Core Types
 # Discoveries
 1. **Enums**
-   1. [[Enum<T>]]
+   1. [[Enum\<T\>]]
    2. [[PropertyType]]
    3. [[PropertyTypeHelper]]
 2. **Engine**
@@ -15,6 +15,7 @@
    1. [[DiscoverableAttribute]]
    2. [[DisplayNameAttribute]]
    3. [[DoNotDiscoverAttribute]]
+
 
 # Discovery API
 1. **Controllers**
