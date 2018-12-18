@@ -1,6 +1,6 @@
 ## Properties
-1. Values:IEnumerable \<T\>
+ - Values:IEnumerable \<T\>
 
 ## Public Methods
-1. **static** ValueOf(value:String):T
-2. **static** DecimalValueOf(value:String):T
+ - **static** ValueOf(value:String):T
+ - **static** DecimalValueOf(value:String):T
