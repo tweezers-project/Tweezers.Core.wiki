@@ -1,4 +1,3 @@
-## Tweezers.Core Types
 # Discoveries
 1. **Enums**
    1. [[Enum T]]
@@ -15,9 +14,14 @@
    1. [[DiscoverableAttribute]]
    2. [[DisplayNameAttribute]]
    3. [[DoNotDiscoverAttribute]]
-
-
-# Discovery API
-1. **Controllers**
-   - [[TweezersController]]
-# Getting Started
+# DiscoveryApi
+1. **Interfaces**
+   1. [[IDatabaseProxy]]
+2. **DataHolders**
+   1. [[FindOptions T]]
+3. **Database**
+   1. [[LocalDatabase]]
+4. **Controllers**
+   1. [[TweezersController T]]
+5. **Attributes**
+   1. [[TweezersIdAttribute]]
