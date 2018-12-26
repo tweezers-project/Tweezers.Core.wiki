@@ -10,3 +10,12 @@ Note: You must pass an [[IDatabaseProxy]] instance to the constructor.
  - Patch(id:String, value:T):ActionResult \<T\>
  - Delete(id:String):Void
 
+
+```csharp
+    public class PersonController : TweezersController<Person>
+    {
+        public PersonController()
+        {
+        }
+    }
+```
