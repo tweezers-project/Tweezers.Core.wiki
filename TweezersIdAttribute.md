@@ -1,4 +1,4 @@
-This attribute is used for [[TweezersController T]] to determine which property in the T entity is the ID of the instance. ?
+This attribute is used for [[TweezersController|TweezersController T]] to determine which property in the T entity is the ID of the instance. ?
 Only **one** property can be marked as [[TweezersId|TweezersIdAttribute]].
 
 ## Example Usage
