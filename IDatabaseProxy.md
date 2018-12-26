@@ -5,4 +5,4 @@ This is the basic interface needed for implementing a Tweezers-friendly database
  - Add(id:Object, data:T):T
  - Edit(id:Object, data:T):T
  - Delete(id:Object):Void
- - List(opts:[[FindOptions \<T\>]]):IEnumerable \<T\>
+ - List(opts:[[FindOptions T]]):IEnumerable \<T\>
