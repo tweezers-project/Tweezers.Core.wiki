@@ -11,7 +11,7 @@ Note: You must pass an [[IDatabaseProxy]] instance to the constructor.
  - Delete(id:String):Void
 
 
-## Example
+## Usage Example
 ```csharp
     public class PersonController : TweezersController<Person>
     {
