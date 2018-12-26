@@ -1,4 +1,4 @@
-This class is responsible for the data needed on List() requests from the [[Tweezers Controller T]]. In order to support pagination.
+This class is responsible for the data needed on List() requests from the [[TweezersController T]]. In order to support pagination.
 
 ## Properties
  - Skip:Int32 - How many entities to skip.
