@@ -11,7 +11,7 @@ Note: You must pass an [[IDatabaseProxy]] instance to the constructor.
  - Delete(id:String):Void
 
 ## Protected Methods
- - ForbiddenResult(method:string, id:string):ActionResult - used to create custom error messages when there are no permissions for the action.
+ - ForbiddenResult(method:string, id:string):ActionResult - used to create custom error messages when there are no permissions for the action. Tweezers returns an empty 404(NotFound) message by default.
 
 ## Usage Example
 ```csharp
