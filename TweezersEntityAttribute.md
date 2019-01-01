@@ -3,7 +3,7 @@ Every discoverable class will be translated to [[DiscoverableMetadata]]
 
 For example:
 ```csharp
-    [Discoverable("Students")]
+    [TweezersEntity("Student", AllowedActions = TweezersAllowedActions.None)]
     public class Student
     {
        ...
