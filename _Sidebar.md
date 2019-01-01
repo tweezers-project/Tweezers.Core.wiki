@@ -1,5 +1,5 @@
 # Tweezers
-1. **Discoveries**
+**Discoveries**
    1. **Rbac**
       1. [[TweezersAllowedActions]]
    2. **Exceptions**
@@ -18,7 +18,7 @@
       2. [[TweezersFieldAttribute]]
       3. [[TweezersIdAttribute]]
       4. [[TweezersIgnoreAttribute]]
-2. **Api**
+**Api**
    1. **Interfaces**
       1. [[IDatabaseProxy]]
    2. **DataHolders**
