@@ -1,4 +1,4 @@
-This enum is used to determine the allowed actions on a discoverable class with a [[TweezersController]].
+This enum is used to determine the allowed actions on a discoverable class with a [[TweezersController|TweezersController T]].
 The actions are:
  * None
  * View - Read-only.
