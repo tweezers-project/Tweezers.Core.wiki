@@ -1,7 +1,7 @@
 This attribute is used to mark classes as Discoverable by Tweezers. 
 Every discoverable class will be translated to [[DiscoverableMetadata]]
 
-The tweezers entity supports the following modifications:
+The tweezers entity supports the following metadata:
  - DisplayName:String
  - AllowedActions:[[TweezersAllowedActions]]
 
