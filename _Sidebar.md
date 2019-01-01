@@ -11,8 +11,6 @@
    5. **Containers**
       1. [[DiscoverableMetadata]]
       2. [[PropertyMetadata]]
-   6. **Common**
-      1. [[ExtensionMethods]]
    7. **Attributes**
       1. [[TweezersEntityAttribute]]
       2. [[TweezersFieldAttribute]]
@@ -23,7 +21,5 @@
       1. [[IDatabaseProxy]]
    2. **DataHolders**
       1. [[FindOptions T]]
-   3. **Database**
-      1. [[LocalDatabase]]
    4. **Controllers**
       1. [[TweezersController T]]
