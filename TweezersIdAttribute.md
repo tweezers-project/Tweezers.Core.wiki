@@ -3,7 +3,7 @@ Only **one** property can be marked as [[TweezersId|TweezersIdAttribute]].
 
 ## Example Usage
 ```csharp
-    [TweezersEntity("Person")]
+    [TweezersEntity("Person", AllowedActions = TweezersAllowedActions.Edit)]
     public class Person
     {
         [TweezersId]
