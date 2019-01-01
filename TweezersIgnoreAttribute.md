@@ -2,7 +2,7 @@ This attribute is used to mark properties and methods that are not selected to b
 
 For example:
 ```csharp
-    [DoNotDiscover]
+    [TweezersIgnore]
     public int Id { get; set; }
 ```
 
