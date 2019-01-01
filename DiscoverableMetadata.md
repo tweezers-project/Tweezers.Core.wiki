@@ -2,6 +2,6 @@ This is the metadata that Tweezers saves for each discoverable class.
 
 It contains the following fields:
 * Name - The fully qualified class name.
-* DisplayName - The desired class display name, injected with the [[TweezersEntityAttribute]].
+* EntityData - The desired entity static data, injected with the [[TweezersEntityAttribute]].
 * PropertyData - A list of all [[discoverable properties|PropertyMetadata]].
 
