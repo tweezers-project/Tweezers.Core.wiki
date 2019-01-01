@@ -3,7 +3,7 @@ Only **one** property can be marked as [[TweezersId|TweezersIdAttribute]].
 
 ## Example Usage
 ```csharp
-    [Discoverable("Person")]
+    [TweezersEntity("Person")]
     public class Person
     {
         [TweezersId]
