@@ -5,4 +5,4 @@ The data contains the following fields:
 * DisplayName - The wanted display name for the property. Injected from an [[DisplayNameAttribute]].
 * [PropertyType](PropertyTypes) - The property's translated type.
 
-If needed, you can mark your property as not discoverable with [**DoNotDiscover**](DoNotDiscoverAttribute)
+If needed, you can mark your property as not discoverable with [[TweezersIgnore|TweezersIgnoreAttribute]]
