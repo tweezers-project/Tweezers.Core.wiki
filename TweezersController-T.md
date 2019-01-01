@@ -10,6 +10,8 @@ Note: You must pass an [[IDatabaseProxy]] instance to the constructor.
  - Patch(id:String, value:T):ActionResult \<T\>
  - Delete(id:String):Void
 
+## Protected Methods
+ - ForbiddenResult(method:string, id:string):ActionResult - used to create custom error messages when there are no permissions for the action.
 
 ## Usage Example
 ```csharp
