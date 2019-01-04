@@ -1,0 +1,1 @@
+Tweezers' entry point controller allows the UI to discover all the entities found in the parent project. It generates a list of [[DiscoverableMetadata]] and serves it to the UI through the '/api/tweezers' route.
