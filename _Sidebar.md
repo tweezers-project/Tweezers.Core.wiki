@@ -1,5 +1,5 @@
-# Tweezers
-[[Home]]
+# [Tweezers Core](Home)
+
 
 ## **Discoveries**
    1. **Rbac**
