@@ -1,4 +1,6 @@
 # Tweezers
+[[Home]]
+
 ## **Discoveries**
    1. **Rbac**
       1. [[TweezersAllowedActions]]
